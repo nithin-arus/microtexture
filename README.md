@@ -262,4 +262,4 @@ If you use this comprehensive texture analysis system in research, please cite t
 
 ## License
 
-This project is intended for academic and research use. The comprehensive feature set makes it particularly valuable for material science, textile engineering, and computer vision research. 
+This project is intended for academic & research use. The comprehensive feature set makes it particularly valuable for material science, textile engineering, and computer vision research. 
